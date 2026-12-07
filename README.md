@@ -1,16 +1,15 @@
-## Hi there 👋
+# Gabriel Salomão Pancione
+**AI Engineer & Full-Stack Developer — Founder @ Salomão AI**
 
-<!--
-**gasalomao/gasalomao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI systems that take over repetitive work — from the first WhatsApp message to the signed contract.
 
-Here are some ideas to get you started:
+## Featured Project
+### [Painel SDR](https://github.com/gasalomao/painel-sdr)
+Multi-tenant SaaS for AI SDR agents: lead capture, Kanban CRM, omnichannel WhatsApp/Instagram inbox, Google Calendar scheduling, RAG with pgvector and multi-LLM routing (Claude, Gemini, GPT, DeepSeek).
+**Stack:** Next.js 16 · TypeScript · PostgreSQL/Supabase · Evolution API · Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+AI Agents · RAG · Prompt Engineering · n8n · MCP · Whisper | TypeScript · Next.js · React · Python · PostgreSQL · Supabase · REST APIs · Webhooks | Docker · GitHub Actions · Vercel · Cloudflare Workers
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/gabriel-salomão-pancione-780108133
